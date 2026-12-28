@@ -45,11 +45,11 @@ I like building AI systems that solve real problems: RAG pipelines, LLM applicat
 ## 🌱 Currently
 
 - Developing a landslide early warning system for North East India (Smart India Hackathon)
-- Sharpening problem solving, with 250+ LeetCode problems solved
+- Sharpening problem solving, with 350+ LeetCode problems solved
 - Looking for AI/ML engineering internships and roles
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sudhansanjay25)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vpsudhansanjay098@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sudhansanjay25)

@@ -47,6 +47,22 @@ I like building AI systems that solve real problems: RAG pipelines, LLM applicat
 
 - Sharpening problem solving, with 350+ LeetCode problems solved
 - Looking for AI engineering internships and roles
+  
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sudhansanjay25&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=8B5CF6" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sudhansanjay25&bg_color=0d1117&color=8B5CF6&line=8B5CF6&point=C084FC&area=true&hide_border=true&custom_title=contribution%20flow" alt="Contribution graph" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudhansanjay25/sudhansanjay25/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sudhansanjay25/sudhansanjay25/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/sudhansanjay25/sudhansanjay25/output/snake.svg" alt="Contribution snake animation" width="100%" />
+</picture>
+
+</div>
 
 ## 📫 Connect
 

@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I’m Sudhan 👋
 
-<!--
-**sudhansanjay25/sudhansanjay25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML engineer in the making.** I’m a B.Tech student in Artificial Intelligence and Data Science at Sri Shakthi Institute of Engineering and Technology, Coimbatore (class of 2027).
 
-Here are some ideas to get you started:
+I like building AI systems that solve real problems: RAG pipelines, LLM applications, computer vision and voice interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI / ML**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-6E40C9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0A7E8C?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FC521F?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+
+**Web and Tools**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **AegisAI** | Enterprise AI governance platform that detects semantic data exfiltration by AI agents | Direct API and middleware integration |
+| **MythSnare** | Voice-first AI fact-checking engine (final year project) | Django, Groq (Whisper, LLaMA), spaCy |
+| **SafeSite** | Construction site safety monitoring with restricted zones and live alerts | YOLOv8, FastAPI, React, Shapely |
+| **VerseVault** | Smart library with face recognition, semantic recommendations and offline voice search | RAG, Vosk |
+| **DriveIntent** | Pedestrian and cyclist trajectory prediction for autonomous vehicles | Machine learning |
+| **Ledger** | Agentic regulatory intelligence and compliance platform | Built for SuRaksha Cyber Hackathon 2.0 |
+
+## 🌱 Currently
+
+- Developing a landslide early warning system for North East India (Smart India Hackathon)
+- Sharpening problem solving, with 250+ LeetCode problems solved
+- Looking for AI/ML engineering internships and roles
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR-USERNAME)

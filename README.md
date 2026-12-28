@@ -45,9 +45,8 @@ I like building AI systems that solve real problems: RAG pipelines, LLM applicat
 
 ## 🌱 Currently
 
-- Developing a landslide early warning system for North East India
 - Sharpening problem solving, with 350+ LeetCode problems solved
-- Looking for AI/ML engineering internships and roles
+- Looking for AI engineering internships and roles
 
 ## 📫 Connect
 
